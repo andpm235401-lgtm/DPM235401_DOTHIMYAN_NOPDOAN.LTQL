@@ -1,0 +1,20 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=HDSD.chm
+Contents file=HDSD.hhc
+Index file=HDSD.hhk
+Binary Index=Yes
+Full-text search=Yes
+Language=0x0409
+Title=HDSD
+Error log file=Errlog.txt
+Default Window=main
+
+[WINDOWS]
+main="HDSD","HDSD.hhc","HDSD.hhk","CaiDat.mht","",,,,,0x41520,240,0x184E,[262,184,762,584],,,,0,0,0,0
+
+[FILES]
+CaiDat.mht
+Chucnang.mht
+Help.mht
+

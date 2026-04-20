@@ -1,0 +1,433 @@
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\rbMonBanChay.rdlc
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\rbDoanhThu.rdlc
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\GUI.exe.config
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\GUI.exe
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\GUI.pdb
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\BUS.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\DAO.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\DTO.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\EnvDTE.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\stdole.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\BUS.pdb
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\BUS.dll.config
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\DAO.pdb
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\DAO.dll.config
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\DTO.pdb
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\DTO.dll.config
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmBanHang.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmDangNhap.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmDanhMucMon.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmDoanhThu.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmDoiMatKhau.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmDoUong.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmDSBan.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmMain.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmMonBanChay.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmTaiKhoan.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.Properties.Resources.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.csproj.Up2Date
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.exe
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.pdb
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.exe.config
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmKhachHang.resources
+E:\LT Quản Lý\QLQuanCF\GUI\obj\Debug\GUI.frmDoiDiem.resources
+E:\LTQL\QLQuanCF\GUI\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\rbMonBanChay.rdlc
+E:\LTQL\QLQuanCF\GUI\bin\Debug\rbDoanhThu.rdlc
+E:\LTQL\QLQuanCF\GUI\bin\Debug\GUI.exe.config
+E:\LTQL\QLQuanCF\GUI\bin\Debug\GUI.exe
+E:\LTQL\QLQuanCF\GUI\bin\Debug\GUI.pdb
+E:\LTQL\QLQuanCF\GUI\bin\Debug\BUS.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\DAO.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\DTO.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\EnvDTE.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\stdole.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\BUS.pdb
+E:\LTQL\QLQuanCF\GUI\bin\Debug\BUS.dll.config
+E:\LTQL\QLQuanCF\GUI\bin\Debug\DAO.pdb
+E:\LTQL\QLQuanCF\GUI\bin\Debug\DAO.dll.config
+E:\LTQL\QLQuanCF\GUI\bin\Debug\DTO.pdb
+E:\LTQL\QLQuanCF\GUI\bin\Debug\DTO.dll.config
+E:\LTQL\QLQuanCF\GUI\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.AboutBox.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmBanHang.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmDangNhap.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmDanhMucMon.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmDoanhThu.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmDoiDiem.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmDoiMatKhau.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmDoUong.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmDSBan.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmKhachHang.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmMain.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmMonBanChay.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.frmTaiKhoan.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.Properties.Resources.resources
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.csproj.Up2Date
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.exe
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.pdb
+E:\LTQL\QLQuanCF\GUI\obj\Debug\GUI.exe.config
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\rbMonBanChay.rdlc
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\rbDoanhThu.rdlc
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\GUI.exe.config
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\GUI.exe
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\GUI.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\BUS.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\DAO.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\DTO.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\EnvDTE.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\stdole.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\BUS.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\BUS.dll.config
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\DAO.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\DAO.dll.config
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\DTO.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\DTO.dll.config
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.exe.config
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.AboutBox.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmBanHang.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDangNhap.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDanhMucMon.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoanhThu.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoiDiem.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoiMatKhau.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoUong.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDSBan.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmKhachHang.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmMain.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmMonBanChay.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmTaiKhoan.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.Properties.Resources.resources
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.Up2Date
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.exe
+E:\LT Quản Lý\QL_QuanCaPhe\GUI\obj\Debug\GUI.pdb
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\rbMonBanChay.rdlc
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\rbDoanhThu.rdlc
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\GUI.exe.config
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\GUI.exe
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\GUI.pdb
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\BUS.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\DAO.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\DTO.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\EnvDTE.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\stdole.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\BUS.pdb
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\BUS.dll.config
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\DAO.pdb
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\DAO.dll.config
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\DTO.pdb
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\DTO.dll.config
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.exe.config
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.AboutBox.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmBanHang.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDangNhap.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDanhMucMon.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoanhThu.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoiDiem.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoiMatKhau.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoUong.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDSBan.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmKhachHang.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmMain.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmMonBanChay.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmTaiKhoan.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.Properties.Resources.resources
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.Up2Date
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.exe
+E:\DoAnLTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.pdb
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\rbMonBanChay.rdlc
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\rbDoanhThu.rdlc
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\GUI.exe.config
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\GUI.exe
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\GUI.pdb
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\BUS.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\DAO.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\DTO.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\EnvDTE.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\stdole.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\BUS.pdb
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\BUS.dll.config
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\DAO.pdb
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\DAO.dll.config
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\DTO.pdb
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\DTO.dll.config
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.AboutBox.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmBanHang.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDangNhap.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDanhMucMon.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoanhThu.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoiDiem.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoiMatKhau.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDoUong.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmDSBan.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmKhachHang.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmMain.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmMonBanChay.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.frmTaiKhoan.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.csproj.Up2Date
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.exe
+D:\LTQL\QL_QuanCaPhe\GUI\obj\Debug\GUI.pdb

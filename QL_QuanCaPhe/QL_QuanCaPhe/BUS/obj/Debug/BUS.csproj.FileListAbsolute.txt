@@ -1,0 +1,48 @@
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\BUS.dll.config
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\BUS.dll
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\BUS.pdb
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\DAO.dll
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\DTO.dll
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\DAO.pdb
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\DAO.dll.config
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\DTO.pdb
+E:\LT Quản Lý\QLQuanCF\BUS\bin\Debug\DTO.dll.config
+E:\LT Quản Lý\QLQuanCF\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+E:\LT Quản Lý\QLQuanCF\BUS\obj\Debug\BUS.Properties.Resources.resources
+E:\LT Quản Lý\QLQuanCF\BUS\obj\Debug\BUS.csproj.GenerateResource.cache
+E:\LT Quản Lý\QLQuanCF\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+E:\LT Quản Lý\QLQuanCF\BUS\obj\Debug\BUS.csproj.Up2Date
+E:\LT Quản Lý\QLQuanCF\BUS\obj\Debug\BUS.dll
+E:\LT Quản Lý\QLQuanCF\BUS\obj\Debug\BUS.pdb
+E:\LTQL\QLQuanCF\BUS\bin\Debug\BUS.dll.config
+E:\LTQL\QLQuanCF\BUS\bin\Debug\BUS.dll
+E:\LTQL\QLQuanCF\BUS\bin\Debug\BUS.pdb
+E:\LTQL\QLQuanCF\BUS\bin\Debug\DAO.dll
+E:\LTQL\QLQuanCF\BUS\bin\Debug\DTO.dll
+E:\LTQL\QLQuanCF\BUS\bin\Debug\DAO.pdb
+E:\LTQL\QLQuanCF\BUS\bin\Debug\DAO.dll.config
+E:\LTQL\QLQuanCF\BUS\bin\Debug\DTO.pdb
+E:\LTQL\QLQuanCF\BUS\bin\Debug\DTO.dll.config
+E:\LTQL\QLQuanCF\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+E:\LTQL\QLQuanCF\BUS\obj\Debug\BUS.Properties.Resources.resources
+E:\LTQL\QLQuanCF\BUS\obj\Debug\BUS.csproj.GenerateResource.cache
+E:\LTQL\QLQuanCF\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+E:\LTQL\QLQuanCF\BUS\obj\Debug\BUS.csproj.Up2Date
+E:\LTQL\QLQuanCF\BUS\obj\Debug\BUS.dll
+E:\LTQL\QLQuanCF\BUS\obj\Debug\BUS.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\BUS.dll.config
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\BUS.dll
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\BUS.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\DAO.dll
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\DTO.dll
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\DAO.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\DAO.dll.config
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\DTO.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\bin\Debug\DTO.dll.config
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\obj\Debug\BUS.Properties.Resources.resources
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\obj\Debug\BUS.csproj.GenerateResource.cache
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\obj\Debug\BUS.csproj.Up2Date
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\obj\Debug\BUS.dll
+E:\LT Quản Lý\QL_QuanCaPhe\BUS\obj\Debug\BUS.pdb

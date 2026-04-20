@@ -1,0 +1,80 @@
+E:\LT Quản Lý\QLQuanCF\DTO\bin\Debug\DTO.dll.config
+E:\LT Quản Lý\QLQuanCF\DTO\bin\Debug\DTO.dll
+E:\LT Quản Lý\QLQuanCF\DTO\bin\Debug\DTO.pdb
+E:\LT Quản Lý\QLQuanCF\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+E:\LT Quản Lý\QLQuanCF\DTO\obj\Debug\DTO.Properties.Resources.resources
+E:\LT Quản Lý\QLQuanCF\DTO\obj\Debug\DTO.csproj.GenerateResource.cache
+E:\LT Quản Lý\QLQuanCF\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+E:\LT Quản Lý\QLQuanCF\DTO\obj\Debug\DTO.dll
+E:\LT Quản Lý\QLQuanCF\DTO\obj\Debug\DTO.pdb
+E:\LTQL\QLQuanCF\DTO\bin\Debug\DTO.dll.config
+E:\LTQL\QLQuanCF\DTO\bin\Debug\DTO.dll
+E:\LTQL\QLQuanCF\DTO\bin\Debug\DTO.pdb
+E:\LTQL\QLQuanCF\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+E:\LTQL\QLQuanCF\DTO\obj\Debug\DTO.Properties.Resources.resources
+E:\LTQL\QLQuanCF\DTO\obj\Debug\DTO.csproj.GenerateResource.cache
+E:\LTQL\QLQuanCF\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+E:\LTQL\QLQuanCF\DTO\obj\Debug\DTO.dll
+E:\LTQL\QLQuanCF\DTO\obj\Debug\DTO.pdb
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\DTO.dll.config
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\DTO.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\DTO.pdb
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\EnvDTE.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\stdole.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LTQL\QL_QuanCaPhe\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+D:\LTQL\QL_QuanCaPhe\DTO\obj\Debug\DTO.Properties.Resources.resources
+D:\LTQL\QL_QuanCaPhe\DTO\obj\Debug\DTO.csproj.GenerateResource.cache
+D:\LTQL\QL_QuanCaPhe\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+D:\LTQL\QL_QuanCaPhe\DTO\obj\Debug\DTO.csproj.Up2Date
+D:\LTQL\QL_QuanCaPhe\DTO\obj\Debug\DTO.dll
+D:\LTQL\QL_QuanCaPhe\DTO\obj\Debug\DTO.pdb

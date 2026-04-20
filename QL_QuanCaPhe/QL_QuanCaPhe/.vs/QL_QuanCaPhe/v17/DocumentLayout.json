@@ -1,0 +1,802 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DoAnLTQL\\QL_QuanCaPhe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\rbdoanhthu.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\rbdoanhthu.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmtaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmtaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmmonbanchay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmmonbanchay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmdoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmdanhmucmon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdanhmucmon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|e:\\doanltql\\ql_quancaphe\\gui\\frmdoidiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdoidiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmdouong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdouong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|e:\\doanltql\\ql_quancaphe\\gui\\frmdoidiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdoidiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmdsban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdsban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\aboutbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\aboutbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\rbmonbanchay.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\rbmonbanchay.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\mon_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\mon_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FD2EBA5-CBBD-47A0-B059-083211A9FA93}|DTO\\DTO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dto\\mon_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FD2EBA5-CBBD-47A0-B059-083211A9FA93}|DTO\\DTO.csproj|solutionrelative:dto\\mon_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\bus\\taikhoan_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|solutionrelative:bus\\taikhoan_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\bus\\nguoidung_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|solutionrelative:bus\\nguoidung_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\bus\\mon_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|solutionrelative:bus\\mon_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\bus\\hoadon_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|solutionrelative:bus\\hoadon_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\bus\\csdl_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|solutionrelative:bus\\csdl_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\bus\\banhang_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|solutionrelative:bus\\banhang_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\bus\\ban_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53362A84-9848-42FF-B63E-C9820315DCAC}|BUS\\BUS.csproj|solutionrelative:bus\\ban_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FD2EBA5-CBBD-47A0-B059-083211A9FA93}|DTO\\DTO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dto\\chitiethoadon_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FD2EBA5-CBBD-47A0-B059-083211A9FA93}|DTO\\DTO.csproj|solutionrelative:dto\\chitiethoadon_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FD2EBA5-CBBD-47A0-B059-083211A9FA93}|DTO\\DTO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dto\\ban_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FD2EBA5-CBBD-47A0-B059-083211A9FA93}|DTO\\DTO.csproj|solutionrelative:dto\\ban_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\taikhoan_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\taikhoan_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\quydinh_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\quydinh_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\nguoidung_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\nguoidung_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\khachhang_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\khachhang_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\hoadon_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\hoadon_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\danhmuc_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\danhmuc_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\csdl_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\csdl_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\banhang_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\banhang_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\dao\\ban_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB3602A-B946-4C7A-9E06-DF83C1B21E59}|DAO\\DAO.csproj|solutionrelative:dao\\ban_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\aboutbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\aboutbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\aboutbox.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\aboutbox.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|E:\\DoAnLTQL\\QL_QuanCaPhe\\gui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2B020855-E064-44FD-953A-567C304DD067}|GUI\\GUI.csproj|solutionrelative:gui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmDoiDiem.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoiDiem.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDoiDiem.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoiDiem.cs",
+              "RelativeToolTip": "GUI\\frmDoiDiem.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAewCkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T14:13:48.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "rbMonBanChay.rdlc [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\rbMonBanChay.rdlc",
+              "RelativeDocumentMoniker": "GUI\\rbMonBanChay.rdlc",
+              "ToolTip": "E:\\LT Qu\u1EA3n L\u00FD\\QL_QuanCaPhe\\GUI\\rbMonBanChay.rdlc [Design]",
+              "RelativeToolTip": "..\\..\\LT Qu\u1EA3n L\u00FD\\QL_QuanCaPhe\\GUI\\rbMonBanChay.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-04-02T13:03:50.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "rbDoanhThu.rdlc [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\rbDoanhThu.rdlc",
+              "RelativeDocumentMoniker": "GUI\\rbDoanhThu.rdlc",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\rbDoanhThu.rdlc [Design]",
+              "RelativeToolTip": "GUI\\rbDoanhThu.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-04-02T13:03:43.762Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmBanHang.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmBanHang.cs",
+              "RelativeDocumentMoniker": "GUI\\frmBanHang.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmBanHang.cs",
+              "RelativeToolTip": "GUI\\frmBanHang.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAgwJ8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:48:01.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Mon_DTO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DTO\\Mon_DTO.cs",
+              "RelativeDocumentMoniker": "DTO\\Mon_DTO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DTO\\Mon_DTO.cs",
+              "RelativeToolTip": "DTO\\Mon_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:49:07.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmDangNhap.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDangNhap.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDangNhap.cs",
+              "RelativeToolTip": "GUI\\frmDangNhap.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAowDcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:24:46.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TaiKhoan_BUS.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\TaiKhoan_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\TaiKhoan_BUS.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\TaiKhoan_BUS.cs",
+              "RelativeToolTip": "BUS\\TaiKhoan_BUS.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:17:09.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NguoiDung_BUS.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\NguoiDung_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\NguoiDung_BUS.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\NguoiDung_BUS.cs",
+              "RelativeToolTip": "BUS\\NguoiDung_BUS.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:17:07.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Mon_BUS.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\Mon_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\Mon_BUS.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\Mon_BUS.cs",
+              "RelativeToolTip": "BUS\\Mon_BUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:17:06.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HoaDon_BUS.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\HoaDon_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\HoaDon_BUS.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\HoaDon_BUS.cs",
+              "RelativeToolTip": "BUS\\HoaDon_BUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:17:06.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BanHang_BUS.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\BanHang_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\BanHang_BUS.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\BanHang_BUS.cs",
+              "RelativeToolTip": "BUS\\BanHang_BUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:17:05.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Ban_BUS.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\Ban_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\Ban_BUS.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\Ban_BUS.cs",
+              "RelativeToolTip": "BUS\\Ban_BUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:17:04.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ChiTietHoaDon_DTO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DTO\\ChiTietHoaDon_DTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ChiTietHoaDon_DTO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DTO\\ChiTietHoaDon_DTO.cs",
+              "RelativeToolTip": "DTO\\ChiTietHoaDon_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:17:02.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Ban_DTO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DTO\\Ban_DTO.cs",
+              "RelativeDocumentMoniker": "DTO\\Ban_DTO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DTO\\Ban_DTO.cs",
+              "RelativeToolTip": "DTO\\Ban_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:17:01.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TaiKhoan_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\TaiKhoan_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\TaiKhoan_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\TaiKhoan_DAO.cs",
+              "RelativeToolTip": "DAO\\TaiKhoan_DAO.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:16:52.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "QuyDinh_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\QuyDinh_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\QuyDinh_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\QuyDinh_DAO.cs",
+              "RelativeToolTip": "DAO\\QuyDinh_DAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:16:47.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "NguoiDung_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\NguoiDung_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\NguoiDung_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\NguoiDung_DAO.cs",
+              "RelativeToolTip": "DAO\\NguoiDung_DAO.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:16:43.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Mon_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\Mon_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\Mon_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\Mon_DAO.cs",
+              "RelativeToolTip": "DAO\\Mon_DAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:16:38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "KhachHang_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\KhachHang_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\KhachHang_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\KhachHang_DAO.cs",
+              "RelativeToolTip": "DAO\\KhachHang_DAO.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:16:30.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "HoaDon_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\HoaDon_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\HoaDon_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\HoaDon_DAO.cs",
+              "RelativeToolTip": "DAO\\HoaDon_DAO.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:16:13.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DanhMuc_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\DanhMuc_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\DanhMuc_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\DanhMuc_DAO.cs",
+              "RelativeToolTip": "DAO\\DanhMuc_DAO.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:16:00.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BanHang_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\BanHang_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\BanHang_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\BanHang_DAO.cs",
+              "RelativeToolTip": "DAO\\BanHang_DAO.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:15:15.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Ban_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\Ban_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\Ban_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\Ban_DAO.cs",
+              "RelativeToolTip": "DAO\\Ban_DAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:15:09.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\DataProvider.cs",
+              "RelativeDocumentMoniker": "DAO\\DataProvider.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\DataProvider.cs",
+              "RelativeToolTip": "DAO\\DataProvider.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:14:59.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\Properties\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\Properties\\Settings.Designer.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\Properties\\Settings.Designer.cs",
+              "RelativeToolTip": "GUI\\Properties\\Settings.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T03:10:41.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "GUI\\Properties\\Settings.settings",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\Properties\\Settings.settings",
+              "RelativeToolTip": "GUI\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2026-04-02T03:10:37.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "GUI\\Properties\\Resources.resx",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\Properties\\Resources.resx",
+              "RelativeToolTip": "GUI\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-02T03:10:35.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "GUI\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "GUI\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T03:10:34.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AboutBox.resx",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\AboutBox.resx",
+              "RelativeDocumentMoniker": "GUI\\AboutBox.resx",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\AboutBox.resx",
+              "RelativeToolTip": "GUI\\AboutBox.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-02T03:07:16.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "packages.config",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\packages.config",
+              "RelativeDocumentMoniker": "GUI\\packages.config",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\packages.config",
+              "RelativeToolTip": "GUI\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-02T03:04:04.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\App.config",
+              "RelativeDocumentMoniker": "GUI\\App.config",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\App.config",
+              "RelativeToolTip": "GUI\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-02T03:03:35.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AboutBox.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\AboutBox.cs",
+              "RelativeDocumentMoniker": "GUI\\AboutBox.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\AboutBox.cs",
+              "RelativeToolTip": "GUI\\AboutBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T03:02:47.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmTaiKhoan.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmTaiKhoan.cs",
+              "RelativeDocumentMoniker": "GUI\\frmTaiKhoan.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmTaiKhoan.cs [Design]",
+              "RelativeToolTip": "GUI\\frmTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:55:53.387Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMonBanChay.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmMonBanChay.cs",
+              "RelativeDocumentMoniker": "GUI\\frmMonBanChay.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmMonBanChay.cs [Design]",
+              "RelativeToolTip": "GUI\\frmMonBanChay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:55:34.059Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmDoUong.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoUong.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDoUong.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoUong.cs [Design]",
+              "RelativeToolTip": "GUI\\frmDoUong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:55:10.302Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmDSBan.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDSBan.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDSBan.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDSBan.cs [Design]",
+              "RelativeToolTip": "GUI\\frmDSBan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:55:09.604Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmDoiMatKhau.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDoiMatKhau.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoiMatKhau.cs [Design]",
+              "RelativeToolTip": "GUI\\frmDoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:55:00.913Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmDoiDiem.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoiDiem.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDoiDiem.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoiDiem.cs [Design]",
+              "RelativeToolTip": "GUI\\frmDoiDiem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:54:46.469Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmDoanhThu.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoanhThu.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDoanhThu.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDoanhThu.cs [Design]",
+              "RelativeToolTip": "GUI\\frmDoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:54:38.966Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmDanhMucMon.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDanhMucMon.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDanhMucMon.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDanhMucMon.cs [Design]",
+              "RelativeToolTip": "GUI\\frmDanhMucMon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:54:23.385Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDangNhap.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "GUI\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:54:14.721Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AboutBox.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\AboutBox.cs",
+              "RelativeDocumentMoniker": "GUI\\AboutBox.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\AboutBox.cs [Design]",
+              "RelativeToolTip": "GUI\\AboutBox.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:54:13.284Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmBanHang.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmBanHang.cs",
+              "RelativeDocumentMoniker": "GUI\\frmBanHang.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmBanHang.cs [Design]",
+              "RelativeToolTip": "GUI\\frmBanHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:54:04.81Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmKhachHang.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmKhachHang.cs",
+              "RelativeDocumentMoniker": "GUI\\frmKhachHang.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmKhachHang.cs [Design]",
+              "RelativeToolTip": "GUI\\frmKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:53:54.447Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "GUI\\frmMain.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmMain.cs",
+              "RelativeToolTip": "GUI\\frmMain.cs",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAuwAcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:13:30.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "GUI\\frmMain.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\GUI\\frmMain.cs [Design]",
+              "RelativeToolTip": "GUI\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:13:28.047Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CSDL_DAO.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\CSDL_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\CSDL_DAO.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\DAO\\CSDL_DAO.cs",
+              "RelativeToolTip": "DAO\\CSDL_DAO.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:12:36.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CSDL_BUS.cs",
+              "DocumentMoniker": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\CSDL_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\CSDL_BUS.cs",
+              "ToolTip": "E:\\DoAnLTQL\\QL_QuanCaPhe\\BUS\\CSDL_BUS.cs",
+              "RelativeToolTip": "BUS\\CSDL_BUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:11:15.521Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+E:\LT Quản Lý\QLQuanCF\DAO\bin\Debug\DAO.dll.config
+E:\LT Quản Lý\QLQuanCF\DAO\bin\Debug\DAO.dll
+E:\LT Quản Lý\QLQuanCF\DAO\bin\Debug\DAO.pdb
+E:\LT Quản Lý\QLQuanCF\DAO\bin\Debug\DTO.dll
+E:\LT Quản Lý\QLQuanCF\DAO\bin\Debug\DTO.pdb
+E:\LT Quản Lý\QLQuanCF\DAO\bin\Debug\DTO.dll.config
+E:\LT Quản Lý\QLQuanCF\DAO\obj\Debug\DAO.csproj.AssemblyReference.cache
+E:\LT Quản Lý\QLQuanCF\DAO\obj\Debug\DAO.Properties.Resources.resources
+E:\LT Quản Lý\QLQuanCF\DAO\obj\Debug\DAO.csproj.GenerateResource.cache
+E:\LT Quản Lý\QLQuanCF\DAO\obj\Debug\DAO.csproj.CoreCompileInputs.cache
+E:\LT Quản Lý\QLQuanCF\DAO\obj\Debug\DAO.csproj.Up2Date
+E:\LT Quản Lý\QLQuanCF\DAO\obj\Debug\DAO.dll
+E:\LT Quản Lý\QLQuanCF\DAO\obj\Debug\DAO.pdb
+E:\LTQL\QLQuanCF\DAO\bin\Debug\DAO.dll.config
+E:\LTQL\QLQuanCF\DAO\bin\Debug\DAO.dll
+E:\LTQL\QLQuanCF\DAO\bin\Debug\DAO.pdb
+E:\LTQL\QLQuanCF\DAO\bin\Debug\DTO.dll
+E:\LTQL\QLQuanCF\DAO\bin\Debug\DTO.pdb
+E:\LTQL\QLQuanCF\DAO\bin\Debug\DTO.dll.config
+E:\LTQL\QLQuanCF\DAO\obj\Debug\DAO.csproj.AssemblyReference.cache
+E:\LTQL\QLQuanCF\DAO\obj\Debug\DAO.Properties.Resources.resources
+E:\LTQL\QLQuanCF\DAO\obj\Debug\DAO.csproj.GenerateResource.cache
+E:\LTQL\QLQuanCF\DAO\obj\Debug\DAO.csproj.CoreCompileInputs.cache
+E:\LTQL\QLQuanCF\DAO\obj\Debug\DAO.csproj.Up2Date
+E:\LTQL\QLQuanCF\DAO\obj\Debug\DAO.dll
+E:\LTQL\QLQuanCF\DAO\obj\Debug\DAO.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\bin\Debug\DAO.dll.config
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\bin\Debug\DAO.dll
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\bin\Debug\DAO.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\bin\Debug\DTO.dll
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\bin\Debug\DTO.pdb
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\bin\Debug\DTO.dll.config
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\obj\Debug\DAO.csproj.AssemblyReference.cache
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\obj\Debug\DAO.Properties.Resources.resources
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\obj\Debug\DAO.csproj.GenerateResource.cache
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\obj\Debug\DAO.csproj.CoreCompileInputs.cache
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\obj\Debug\DAO.csproj.Up2Date
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\obj\Debug\DAO.dll
+E:\LT Quản Lý\QL_QuanCaPhe\DAO\obj\Debug\DAO.pdb
